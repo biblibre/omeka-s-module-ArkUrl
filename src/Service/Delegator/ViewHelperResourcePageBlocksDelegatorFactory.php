@@ -8,7 +8,7 @@ use Omeka\Module\Manager as OmekaModuleManager;
 
 class ViewHelperResourcePageBlocksDelegatorFactory implements DelegatorFactoryInterface
 {
-    public function __invoke(ContainerInterface $container, $name, callable $callback, array $options = null)
+    public function __invoke(ContainerInterface $container, $name, callable $callback, ?array $options = null)
     {
         $moduleManager = $container->get('Omeka\ModuleManager');
         if ($this->moduleIsActive($moduleManager, 'Quark') || $this->moduleIsActive($moduleManager, 'Ark')) {
